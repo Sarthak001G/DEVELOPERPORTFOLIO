@@ -3,9 +3,18 @@
  */
 
 const RENDERERS = {
-  aurora:  () => window.TemplateAurora,
-  minimal: () => window.TemplateMinimal,
-  neon:    () => window.TemplateNeon,
+  aether:      () => window.TemplateAether,
+  aurora:      () => window.TemplateAurora,
+  bento:       () => window.TemplateBento,
+  canvas:      () => window.TemplateCanvas,
+  dimension:   () => window.TemplateDimension,
+  flow:        () => window.TemplateFlow,
+  minimal:     () => window.TemplateMinimal,
+  monograph:   () => window.TemplateMonograph,
+  neon:        () => window.TemplateNeon,
+  obsidian:    () => window.TemplateObsidian,
+  orbit:       () => window.TemplateOrbit,
+  'pixel-grid': () => window.TemplatePixelGrid,
 };
 
 const SECTIONS = [
@@ -38,9 +47,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // ── Load config from Store ────────────────────────────────
 const TEMPLATE_DEFAULTS = {
-  aurora:  { primaryColor: '#3b82f6', secondaryColor: '#8b5cf6', bgColor: '#060d1f' },
-  minimal: { primaryColor: '#3b82f6', secondaryColor: '#6b7280', bgColor: '#ffffff' },
-  neon:    { primaryColor: '#00ff88', secondaryColor: '#00d4ff', bgColor: '#020817' },
+  aether:      { primaryColor: '#8b5cf6', secondaryColor: '#38bdf8', bgColor: '#0a0f1e' },
+  aurora:      { primaryColor: '#3b82f6', secondaryColor: '#8b5cf6', bgColor: '#060d1f' },
+  bento:       { primaryColor: '#e07a5f', secondaryColor: '#7c6cf0', bgColor: '#f8f9fa' },
+  canvas:      { primaryColor: '#e10600', secondaryColor: '#8b5cf6', bgColor: '#0a0a0a' },
+  dimension:   { primaryColor: '#8b5cff', secondaryColor: '#3d8bff', bgColor: '#09090b' },
+  flow:        { primaryColor: '#d85a3a', secondaryColor: '#1f6b58', bgColor: '#faf8f5' },
+  minimal:     { primaryColor: '#3b82f6', secondaryColor: '#6b7280', bgColor: '#ffffff' },
+  monograph:   { primaryColor: '#d9532f', secondaryColor: '#141414', bgColor: '#121212' },
+  neon:        { primaryColor: '#00ff88', secondaryColor: '#00d4ff', bgColor: '#020817' },
+  obsidian:    { primaryColor: '#c6a15b', secondaryColor: '#8b5cf6', bgColor: '#141414' },
+  orbit:       { primaryColor: '#38bdf8', secondaryColor: '#9333ea', bgColor: '#070a13' },
+  'pixel-grid': { primaryColor: '#6366f1', secondaryColor: '#3b82f6', bgColor: '#f4f6fb' },
 };
 
 function loadConfig() {

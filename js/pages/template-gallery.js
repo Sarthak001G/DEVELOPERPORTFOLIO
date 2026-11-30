@@ -4,11 +4,46 @@
 
 const TEMPLATES = [
   {
+    id: 'aether',
+    name: 'Aether',
+    description: 'Deep midnight navy with split-screen hero, violet & electric-blue gradients, and glass cards',
+    renderer: () => window.TemplateAether,
+    palette: ['#0a0f1e', '#8b5cf6', '#38bdf8'],
+  },
+  {
     id: 'aurora',
     name: 'Aurora',
     description: 'Dark gradient with glassmorphism — premium and bold',
     renderer: () => window.TemplateAurora,
     palette: ['#0a0f1e', '#3b82f6', '#8b5cf6'],
+  },
+  {
+    id: 'bento',
+    name: 'Bento Studio',
+    description: 'Asymmetrical pastel bento grid — personal site meets a refined studio layout',
+    renderer: () => window.TemplateBento,
+    palette: ['#f8f9fa', '#e07a5f', '#7c6cf0'],
+  },
+  {
+    id: 'canvas',
+    name: 'Bold Canvas',
+    description: 'Oversized editorial type, asymmetric grids, and a strict black, paper, and red palette',
+    renderer: () => window.TemplateCanvas,
+    palette: ['#0a0a0a', '#e10600', '#f4f4f0'],
+  },
+  {
+    id: 'dimension',
+    name: 'Digital Dimension',
+    description: 'Violet and electric-blue space with layered glass and a 3D hero stage',
+    renderer: () => window.TemplateDimension,
+    palette: ['#09090b', '#8b5cff', '#3d8bff'],
+  },
+  {
+    id: 'flow',
+    name: 'Creative Flow',
+    description: 'Organic editorial flow — serif headlines, clay and moss accents, staggered story bands',
+    renderer: () => window.TemplateFlow,
+    palette: ['#faf8f5', '#d85a3a', '#1f6b58'],
   },
   {
     id: 'minimal',
@@ -18,11 +53,39 @@ const TEMPLATES = [
     palette: ['#ffffff', '#3b82f6', '#f3f4f6'],
   },
   {
+    id: 'monograph',
+    name: 'Monograph',
+    description: 'High-end editorial portfolio — black, ivory & burnt orange with oversized typography',
+    renderer: () => window.TemplateMonograph,
+    palette: ['#121212', '#d9532f', '#f5f2eb'],
+  },
+  {
     id: 'neon',
     name: 'Neon',
-    description: 'Cyberpunk neon — bold, edgy, and unforgettable',
+    description: 'Cyberpunk neon — bold, edgy, terminal aesthetic and unforgettable',
     renderer: () => window.TemplateNeon,
     palette: ['#020817', '#00ff88', '#00d4ff'],
+  },
+  {
+    id: 'obsidian',
+    name: 'Obsidian Luxe',
+    description: 'Charcoal cinematic layout with champagne accents and serif editorial type',
+    renderer: () => window.TemplateObsidian,
+    palette: ['#141414', '#c6a15b', '#e5e5e5'],
+  },
+  {
+    id: 'orbit',
+    name: 'Orbit',
+    description: 'Futuristic cosmic aesthetic — midnight blue & deep violet with orbital rings and layered glass',
+    renderer: () => window.TemplateOrbit,
+    palette: ['#070a13', '#38bdf8', '#9333ea'],
+  },
+  {
+    id: 'pixel-grid',
+    name: 'Pixel Grid',
+    description: 'Asymmetrical bento-grid developer website in light lavender, off-white & soft blue',
+    renderer: () => window.TemplatePixelGrid,
+    palette: ['#f4f6fb', '#6366f1', '#3b82f6'],
   },
 ];
 

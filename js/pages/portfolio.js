@@ -3,12 +3,34 @@
  */
 
 const RENDERERS = {
-  aurora:  () => window.TemplateAurora,
-  minimal: () => window.TemplateMinimal,
-  neon:    () => window.TemplateNeon,
+  aether:      () => window.TemplateAether,
+  aurora:      () => window.TemplateAurora,
+  bento:       () => window.TemplateBento,
+  canvas:      () => window.TemplateCanvas,
+  dimension:   () => window.TemplateDimension,
+  flow:        () => window.TemplateFlow,
+  minimal:     () => window.TemplateMinimal,
+  monograph:   () => window.TemplateMonograph,
+  neon:        () => window.TemplateNeon,
+  obsidian:    () => window.TemplateObsidian,
+  orbit:       () => window.TemplateOrbit,
+  'pixel-grid': () => window.TemplatePixelGrid,
 };
 
-const TEMPLATE_NAMES = { aurora: 'Aurora', minimal: 'Minimal', neon: 'Neon' };
+const TEMPLATE_NAMES = {
+  aether: 'Aether',
+  aurora: 'Aurora',
+  bento: 'Bento Studio',
+  canvas: 'Bold Canvas',
+  dimension: 'Digital Dimension',
+  flow: 'Creative Flow',
+  minimal: 'Minimal',
+  monograph: 'Monograph',
+  neon: 'Neon',
+  obsidian: 'Obsidian Luxe',
+  orbit: 'Orbit',
+  'pixel-grid': 'Pixel Grid',
+};
 
 let currentHtml = '';
 

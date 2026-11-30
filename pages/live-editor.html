@@ -83,10 +83,19 @@
         <!-- Template Selector -->
         <div class="ctrl-section">
           <div class="ctrl-section-title">Template</div>
-          <div class="template-btns" id="template-switcher">
+          <div class="template-btns" id="template-switcher" style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-2)">
+            <button class="tpl-btn" data-tpl="aether">Aether</button>
             <button class="tpl-btn" data-tpl="aurora">Aurora</button>
+            <button class="tpl-btn" data-tpl="bento">Bento</button>
+            <button class="tpl-btn" data-tpl="canvas">Canvas</button>
+            <button class="tpl-btn" data-tpl="dimension">Dimension</button>
+            <button class="tpl-btn" data-tpl="flow">Flow</button>
             <button class="tpl-btn" data-tpl="minimal">Minimal</button>
+            <button class="tpl-btn" data-tpl="monograph">Monograph</button>
             <button class="tpl-btn" data-tpl="neon">Neon</button>
+            <button class="tpl-btn" data-tpl="obsidian">Obsidian</button>
+            <button class="tpl-btn" data-tpl="orbit">Orbit</button>
+            <button class="tpl-btn" data-tpl="pixel-grid">Pixel Grid</button>
           </div>
         </div>
 
@@ -279,9 +288,18 @@
 <script src="../js/core/theme.js"></script>
 <script src="../js/core/auth.js"></script>
 <script>if (!Auth.isLoggedIn()) { window.location.href = 'auth.html'; }</script>
+<script src="../js/templates/template-aether.js"></script>
 <script src="../js/templates/template-aurora.js"></script>
+<script src="../js/templates/template-bento.js"></script>
+<script src="../js/templates/template-canvas.js"></script>
+<script src="../js/templates/template-dimension.js"></script>
+<script src="../js/templates/template-flow.js"></script>
 <script src="../js/templates/template-minimal.js"></script>
+<script src="../js/templates/template-monograph.js"></script>
 <script src="../js/templates/template-neon.js"></script>
+<script src="../js/templates/template-obsidian.js"></script>
+<script src="../js/templates/template-orbit.js"></script>
+<script src="../js/templates/template-pixel-grid.js"></script>
 <script src="../js/pages/live-editor.js"></script>
 <script src="../satyam/project-widget.js" defer></script>
 </body>
